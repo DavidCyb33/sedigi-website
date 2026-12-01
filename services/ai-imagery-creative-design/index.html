@@ -122,7 +122,9 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/light-theme.css?v=1">
-</head>
+<style>
+.compare-wrap{margin-top:32px}.compare-stage{--split:50%;position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:12px;background:#eee;isolation:isolate}.compare-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.compare-basic{clip-path:inset(0 calc(100% - var(--split)) 0 0)}.compare-label{position:absolute;top:14px;background:#181818;color:white;padding:7px 12px;border-radius:5px;font-size:clamp(10px,1.4vw,14px);pointer-events:none}.compare-left{left:12px}.compare-right{right:12px}.compare-line{position:absolute;left:var(--split);top:0;bottom:0;width:3px;background:#7955b5;transform:translateX(-50%);pointer-events:none}.compare-line span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:white;color:#7955b5;border:2px solid #7955b5;font-size:25px;box-shadow:0 2px 8px #0004}.compare-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:3}.compare-stage:focus-within{outline:3px solid #7955b5;outline-offset:4px}.compare-notes{margin-top:18px}
+</style></head>
 
 <body>
 
@@ -252,47 +254,19 @@ home-care scenario. The difference lies in creative direction,
 realism, composition and refinement.
 </p>
 
-<div class="ai-comparison">
-
-<article class="ai-example">
-<img
- src="/assets/ai-imagery-basic-example.png"
- alt="Illustrative basic AI-generated image of a care worker with an older woman"
- loading="lazy"
- width="1600"
- height="1000">
-
-<div class="ai-example-content">
-<div class="ai-example-label">Example 01 / Basic generation</div>
-<h3>A generic AI result</h3>
-<p>
-A visually appealing image at first glance, but one with
-overly polished skin, a staged interaction and the familiar
-appearance of generic AI-generated stock photography.
-</p>
+<div class="compare-wrap">
+<p id="compare-help">Drag the handle left or right to compare the two approaches. You can also use the arrow keys.</p>
+<div class="compare-stage">
+<img src="/assets/ai-imagery-sedigi-refined.png" alt="Sedigi creative direction: natural interaction between fictional care worker and older woman" width="1600" height="1000" loading="lazy">
+<img class="compare-basic" src="/assets/ai-imagery-basic-example.png" alt="Basic AI generation of the same fictional home-care scenario" width="1600" height="1000" loading="lazy">
+<span class="compare-label compare-left">Basic AI generation</span><span class="compare-label compare-right">Sedigi creative direction</span>
+<div class="compare-line" aria-hidden="true"><span>↔</span></div>
+<input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Percentage of basic AI image revealed" aria-describedby="compare-help">
 </div>
-</article>
-
-<article class="ai-example">
-<img
- src="/assets/ai-imagery-sedigi-refined.png"
- alt="Sedigi AI-generated home-care imagery showing a care worker interacting naturally with an older woman"
- loading="lazy"
- width="1600"
- height="1000">
-
-<div class="ai-example-content">
-<div class="ai-example-label">Example 02 / Sedigi creative direction</div>
-<h3>A more natural result</h3>
-<p>
-A warmer, more believable interaction, with realistic skin
-texture, thoughtful lighting, relevant surroundings and
-a composition designed for a care provider's website.
-</p>
-</div>
-</article>
-
-</div>
+<div class="ai-comparison compare-notes">
+<article class="ai-example"><div class="ai-example-content"><div class="ai-example-label">01 / Basic generation</div><h3>A generic AI result</h3><p>Overly polished skin, a staged interaction and the familiar appearance of generic AI-generated stock photography.</p></div></article>
+<article class="ai-example"><div class="ai-example-content"><div class="ai-example-label">02 / Sedigi creative direction</div><h3>A more natural result</h3><p>A warmer, more believable interaction, with realistic skin texture, thoughtful lighting, relevant surroundings and a composition designed for a care provider's website.</p></div></article>
+</div></div>
 
 <div class="ai-checks">
 <div class="ai-check"><strong>Realism:</strong> More natural-looking people and environments.</div>
@@ -533,5 +507,5 @@ We'll help you explore a practical, affordable solution.
 </div>
 </footer>
 
-</body>
+<script>document.querySelectorAll('.compare-range').forEach(function(input){const stage=input.closest('.compare-stage');function update(){stage.style.setProperty('--split',input.value+'%')}input.addEventListener('input',update);update()});</script></body>
 </html>
