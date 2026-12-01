@@ -145,7 +145,7 @@ main > .hero{isolation:isolate;position:relative;min-height:450px;display:flex;f
 main > .hero::before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);z-index:-1;pointer-events:none;mask-image:none;opacity:1;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.98) 22%,rgba(255,255,255,.78) 43%,transparent 74%),url('/assets/Luminous%20Stardust%20Dunes.png') right center / cover no-repeat}
 .accent-dot{color:#7955b5}
 @media(max-width:700px){main > .hero{min-height:340px}main > .hero::before{background-position:center,70% center;opacity:.5}}
-</style></head>
+</style><style>header .nav-links{align-items:center}header .nav-links a{font-weight:600}header .nav-links a.nav-quote{background:#181818;color:#fff;padding:11px 17px;border:1px solid #181818}header .nav-links a:hover{color:#7955b5}header .nav-links a.nav-quote:hover{color:#fff;background:#333}</style></head>
 
 <body>
 
@@ -156,12 +156,7 @@ main > .hero::before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2)
            alt="Sedigi" class="logo">
     </a>
 
-    <div class="nav-links">
-      <a href="/">Home</a>
-      <a href="/#services">Services</a>
-      <a href="/insights/" aria-current="page">Insights</a>
-      <a href="/#contact">Contact</a>
-    </div>
+    <div class="nav-links"><a href="/#services">Services</a><a href="/#about">About</a><a href="/insights/" aria-current="page">Insights</a><a href="/#contact">Contact</a><a class="nav-quote" href="/quote/">Request a Quote</a></div>
   </nav>
 </header>
 
