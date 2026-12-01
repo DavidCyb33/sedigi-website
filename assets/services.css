@@ -1,11 +1,11 @@
 
 :root {
-  color-scheme: dark;
-  --bg: #090909;
-  --panel: #151515;
-  --line: #303030;
-  --text: #f5f5f5;
-  --muted: #b0b0b0;
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --line: #d0d0d0;
+  --text: #303030;
+  --muted: #303030;
 }
 
 * { box-sizing: border-box; }
@@ -55,10 +55,10 @@ nav {
 }
 
 .nav-links a:hover,
-.nav-links a:focus-visible { color: white; }
+.nav-links a:focus-visible { color: #303030; }
 
 .eyebrow {
-  color: #aaa;
+  color: #303030;
   text-transform: uppercase;
   letter-spacing: 3px;
   font-size: 12px;
@@ -76,26 +76,26 @@ nav {
 
 .lead {
   font-size: 19px;
-  color: #c2c2c2;
+  color: #303030;
   max-width: 770px;
 }
 
 .button {
   display: inline-block;
-  background: #fff;
-  color: #000;
+  background: #f7f7f7;
+  color: #181818;
   padding: 13px 23px;
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
   margin-top: 20px;
-  border: 1px solid #fff;
+  border: 1px solid #d0d0d0;
 }
 
 .button:hover,
 .button:focus-visible {
   background: transparent;
-  color: white;
+  color: #303030;
 }
 
 section {
@@ -139,7 +139,7 @@ p { max-width: 850px; }
 .kicker {
   font-size: 12px;
   letter-spacing: 2px;
-  color: #999;
+  color: #303030;
   text-transform: uppercase;
 }
 
@@ -165,7 +165,7 @@ p { max-width: 850px; }
 
 .gallery figcaption {
   padding: 15px 18px;
-  color: #bbb;
+  color: #303030;
   font-size: 14px;
 }
 
@@ -194,13 +194,13 @@ p { max-width: 850px; }
   flex-wrap: wrap;
 }
 
-.footer-inner a { color: #bbb; }
+.footer-inner a { color: #303030; }
 
 footer {
   border-top: 1px solid var(--line);
   padding: 25px 0;
   font-size: 13px;
-  color: #aaa;
+  color: #303030;
 }
 
 .compare-tabs {
@@ -211,22 +211,22 @@ footer {
 
 .compare-tabs button {
   padding: 12px 22px;
-  background: #222;
-  border: 1px solid #555;
-  color: white;
+  background: #ffffff;
+  border: 1px solid #d0d0d0;
+  color: #303030;
   cursor: pointer;
   font: inherit;
 }
 
 .compare-tabs button[aria-pressed=true] {
-  background: white;
-  color: black;
+  background: #f7f7f7;
+  color: #181818;
 }
 
 .compare-result {
   padding: 25px;
-  background: #161616;
-  border: 1px solid #444;
+  background: #ffffff;
+  border: 1px solid #d0d0d0;
   min-height: 185px;
 }
 
@@ -234,24 +234,24 @@ footer {
 
 .comparison-note {
   font-size: 14px;
-  color: #aaa;
+  color: #303030;
 }
 
 .back {
-  color: #bbb;
+  color: #303030;
   font-size: 14px;
 }
 
 .callout {
-  border-left: 3px solid #fff;
+  border-left: 3px solid #d0d0d0;
   padding: 8px 22px;
   margin: 30px 0;
-  background: #151515;
+  background: #ffffff;
 }
 
 .small {
   font-size: 13px;
-  color: #aaa;
+  color: #303030;
 }
 
 @media (max-width: 720px) {
@@ -282,8 +282,8 @@ footer {
 
 .portfolio-card {
   overflow: hidden;
-  background: #171717;
-  border: 1px solid #353535;
+  background: #ffffff;
+  border: 1px solid #d0d0d0;
   border-radius: 12px;
 }
 
@@ -291,7 +291,7 @@ footer {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #eeede9;
+  background: #f7f7f7;
   padding: 18px;
 }
 
@@ -303,12 +303,12 @@ footer {
 }
 
 .portfolio-art.dark {
-  background: #101010;
+  background: #ffffff;
 }
 
 .portfolio-art.official {
   min-height: 300px;
-  background: #080808;
+  background: #ffffff;
 }
 
 .portfolio-art.official img {
@@ -324,14 +324,14 @@ footer {
 }
 
 .portfolio-info p {
-  color: #bcbcbc;
+  color: #303030;
   margin: 0;
 }
 
 .portfolio-note {
   margin-top: 24px;
   font-size: 13px;
-  color: #aaa;
+  color: #303030;
 }
 
 /* Individual quadrants from the approved
@@ -396,11 +396,11 @@ footer {
    ========================================== */
 
 html {
-  background: #090909;
+  background: #ffffff;
 }
 
 body {
-  background-color: #090909;
+  background-color: #ffffff;
   isolation: isolate;
 }
 
@@ -413,8 +413,7 @@ body::before {
   z-index: -1;
   pointer-events: none;
 
-  background-image:
-    radial-gradient(
+  background-image: radial-gradient(
       ellipse at 18% 22%,
       rgba(255,255,255,0.045),
       transparent 42%
@@ -442,8 +441,7 @@ body::after {
   z-index: -1;
   pointer-events: none;
 
-  background-image:
-    radial-gradient(
+  background-image: radial-gradient(
       1px 1px at 12% 18%,
       rgba(255,255,255,0.65) 98%,
       transparent
