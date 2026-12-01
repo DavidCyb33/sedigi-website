@@ -1,21 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://sedigi.co.uk/</loc>
-  </url>
-  <url>
-    <loc>https://sedigi.co.uk/insights/</loc>
-  </url>
-  <url>
-    <loc>https://sedigi.co.uk/insights/website-costing-you-customers/</loc>
-  </url>
-  <url>
-    <loc>https://sedigi.co.uk/quote/</loc>
-  </url>
-  <url>
-    <loc>https://sedigi.co.uk/privacy/</loc>
-  </url>
-  <url>
-    <loc>https://sedigi.co.uk/insights/surely-theres-a-better-way/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
+  <url><loc>https://sedigi.co.uk/</loc></url>
+  <url><loc>https://sedigi.co.uk/insights/</loc></url>
+  <url><loc>https://sedigi.co.uk/insights/surely-theres-a-better-way/</loc></url>
+  <url><loc>https://sedigi.co.uk/insights/website-costing-you-customers/</loc></url>
+  <url><loc>https://sedigi.co.uk/privacy/</loc></url>
+  <url><loc>https://sedigi.co.uk/quote/</loc></url>
+  <url><loc>https://sedigi.co.uk/services/ai-imagery-creative-design/</loc></url>
+  <url><loc>https://sedigi.co.uk/services/automation-business-tools/</loc></url>
+  <url><loc>https://sedigi.co.uk/services/branding-logo-design/</loc></url>
+  <url><loc>https://sedigi.co.uk/services/business-documents-templates/</loc></url>
+  <url><loc>https://sedigi.co.uk/services/digital-health-check/</loc></url>
+  <url><loc>https://sedigi.co.uk/services/seo-geo-content/</loc></url>
+  <url><loc>https://sedigi.co.uk/services/social-media-design-content/</loc></url>
+  <url><loc>https://sedigi.co.uk/services/website-design/</loc></url>
 </urlset>
