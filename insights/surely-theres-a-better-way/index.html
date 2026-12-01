@@ -172,6 +172,45 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
     }
+  
+    .article-header { padding: 64px 0 48px; }
+    .article-header .container { max-width: 1040px; }
+    .article-header h1 { font-size: clamp(38px, 6vw, 70px); max-width: 900px; letter-spacing: -.045em; }
+    .subtitle { color: #d0d0d0; line-height: 1.55; }
+    .journal-byline { color: #bcbcbc; font-size: 14px; margin-top: 28px; }
+    .journal-byline strong { color: #f5f5f5; }
+    .journal-layout { display: grid; grid-template-columns: 220px minmax(0, 700px); gap: 64px; justify-content: center; align-items: start; }
+    .journal-contents { position: sticky; top: 32px; padding-top: 54px; }
+    .journal-contents nav { display: block; min-height: 0; padding: 0; }
+    .contents-label { font-size: 11px; letter-spacing: .16em; color: #bcbcbc; }
+    .journal-contents ol { list-style: none; padding: 0; margin: 18px 0; border-left: 1px solid #383838; }
+    .journal-contents li { margin: 0; }
+    .journal-contents a { display: block; padding: 9px 14px; color: #bcbcbc; font-size: 13px; line-height: 1.5; text-decoration: none; }
+    .journal-contents a:hover, .journal-contents a:focus-visible { color: white; background: #202020; }
+    .journal-article { min-width: 0; }
+    .article-body { padding: 48px 0 80px; max-width: 66ch; }
+    .article-body p, .article-body li { font-size: 19px; line-height: 1.8; color: #e0e0e0; margin: 0 0 1.25em; overflow-wrap: break-word; }
+    .article-body > p:first-child { font-size: 22px; color: #fff; line-height: 1.65; }
+    .article-body h2 { margin: 54px 0 22px; padding-top: 26px; border-top: 1px solid #303030; font-size: clamp(26px, 3vw, 34px); scroll-margin-top: 30px; }
+    .article-body .journal-quote { border-left: 2px solid #eee; padding: 10px 0 10px 24px; margin: 30px 0; font-size: clamp(23px, 3vw, 30px); line-height: 1.45; color: white; font-weight: 600; letter-spacing: -.025em; }
+    .article-body .cta { margin-top: 48px; padding: 28px; }
+    .article-body .cta h2 { border: 0; padding: 0; font-size: 23px; }
+    .article-body .cta p { font-size: 16px; }
+    .reading-progress { position: fixed; z-index: 100; top: 0; left: 0; height: 3px; width: 100%; background: #fff; transform: scaleX(0); transform-origin: left; pointer-events: none; }
+    @media(max-width: 900px) {
+      .journal-layout { display: block; max-width: 740px; }
+      .journal-contents { position: static; padding-top: 24px; }
+      .journal-contents ol { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .article-body { padding-top: 28px; }
+    }
+    @media(max-width: 550px) {
+      .article-header { padding: 42px 0 30px; }
+      .article-body p, .article-body li { font-size: 18px; line-height: 1.75; }
+      .journal-contents ol { display: block; }
+      .article-body .journal-quote { padding-left: 16px; }
+      .article-body h2 { margin-top: 40px; }
+      .journal-byline { line-height: 1.8; }
+    }
   </style>
 
   <meta property="og:type" content="article">
@@ -191,6 +230,7 @@
 </head>
 
 <body>
+<div class="reading-progress" aria-hidden="true"></div>
 
 <header>
   <nav class="container" aria-label="Main navigation">
@@ -208,14 +248,14 @@
   </nav>
 </header>
 
-<main><header class="article-header"><div class="container"><div class="eyebrow">Sedigi / Beyond the Horizon / The Founder's Journal — 001</div><h1>Surely, There's a Better Way of Doing This?</h1><p class="subtitle">How curiosity, artificial intelligence and a determination to do things differently are shaping the early days of Sedigi/.</p><p>David Hewitt · <time datetime="2026-12-01">1 December 2026</time></p></div></header><article class="container"><div class="article-body"><p>From my earliest days working in an office, I regularly found myself asking the same question.</p>
-<p><em>Surely, there's a better way of doing this?</em></p>
+<main><header class="article-header"><div class="container"><div class="eyebrow">Sedigi / Beyond the Horizon / The Founder's Journal — 001</div><h1>Surely, There's a Better Way of Doing This?</h1><p class="subtitle">How curiosity, artificial intelligence and a determination to do things differently are shaping the early days of Sedigi/.</p><p class="journal-byline"><strong>David Hewitt</strong> · <time datetime="2026-12-01">1 December 2026</time> · 8 min read</p></div></header><div class="container journal-layout"><aside class="journal-contents"><nav aria-label="Article contents"><p class="contents-label">IN THIS EDITION</p><ol><li><a href="#section-1">A new business, not a new beginning</a></li><li><a href="#section-2">A curiosity that existed long before AI</a></li><li><a href="#section-3">Learning to speak a different language</a></li><li><a href="#section-4">Building the foundations of Sedigi/</a></li><li><a href="#section-5">Finding our first customers</a></li><li><a href="#section-6">Turning curiosity into capability</a></li><li><a href="#section-7">Technology with a purpose</a></li><li><a href="#section-8">The beginning of something</a></li></ol></nav></aside><article class="journal-article"><div class="article-body"><p>From my earliest days working in an office, I regularly found myself asking the same question.</p>
+<p class="journal-quote"><em>Surely, there's a better way of doing this?</em></p>
 <p>Whether it was a spreadsheet, a reporting process or a repetitive administrative task, I've always been interested in finding a better way of getting from A to B.</p>
 <p>Sometimes that meant spending considerably more time developing a solution than it would have taken to complete the original task. But the satisfaction of creating something that could save hours of work in the future made it worthwhile.</p>
 <p>I didn't realise it at the time, but that way of thinking would eventually become one of the foundations of my own business.</p>
 <p>Over the past few weeks, I've been building Sedigi/, an independent UK-based digital services business focused on helping organisations improve their online presence, simplify processes and make better use of technology.</p>
 <p>Through this journal, I want to share an insight into that journey. Not just what we're building, but why we're building it, how we're approaching things and what we're learning along the way.</p>
-<h2>A new business, not a new beginning</h2>
+<h2 id="section-1">A new business, not a new beginning</h2>
 <p>Whilst Sedigi/ is a new business, the experience behind it isn't.</p>
 <p>Having spent over a decade working across marketing, systems, finance, compliance and business operations, I've seen first-hand how much of a difference the right digital solutions can make to an organisation.</p>
 <p>I've also seen how unnecessarily complicated things can become. Businesses relying on outdated processes, spending hours completing tasks that could be automated, struggling to maintain their online presence or paying for services that don't necessarily deliver what they need.</p>
@@ -224,7 +264,7 @@
 <p>There was something incredibly rewarding about taking a process that had frustrated people for months, sometimes years, and making it simpler.</p>
 <p>Sedigi/ was created with those experiences in mind.</p>
 <p>The intention isn't to become another digital agency offering the same services in the same way. It's to build a business that understands how other businesses actually operate.</p>
-<h2>A curiosity that existed long before AI</h2>
+<h2 id="section-2">A curiosity that existed long before AI</h2>
 <p>Artificial intelligence has taken that curiosity and brought it to life. It's almost like seeing something that previously existed in black and white suddenly appear in colour.</p>
 <p>Ideas that I might previously have dismissed because I didn't possess the technical knowledge to develop them are now things I can actively explore.</p>
 <p>I don't claim to be a software developer or a programmer. What I do have, however, is a willingness to learn, an almost obsessive curiosity and a determination to understand how something can be achieved.</p>
@@ -232,7 +272,7 @@
 <p>AI has been no different.</p>
 <p>What fascinates me most isn't necessarily what artificial intelligence can do today. It's what becomes possible when you combine it with your own experience, ideas and understanding of a problem.</p>
 <p>For someone who has spent much of their working life questioning how things could be done differently, that's an incredibly exciting prospect.</p>
-<h2>Learning to speak a different language</h2>
+<h2 id="section-3">Learning to speak a different language</h2>
 <p>One of the things I've become particularly interested in is how we communicate with artificial intelligence.</p>
 <p>On the surface, it's incredibly straightforward. You can ask AI what the weather is like today, request help writing an email or ask it to explain something you don't understand.</p>
 <p>But there's another layer to it that I've gradually become fascinated by.</p>
@@ -241,9 +281,9 @@
 <p>The more I've understood it, the better the results I've been able to achieve. Not simply because the technology itself is becoming more capable, but because I've become better at communicating what I want to accomplish.</p>
 <p>There have been occasions where I've spent hours working towards a particular outcome, only to realise that the problem wasn't necessarily with the technology, but with the way I was communicating with it.</p>
 <p>I've also learned that AI doesn't always get things right. It requires direction, scrutiny, patience and, importantly, the ability to recognise when something isn't good enough.</p>
-<p>Having access to AI and knowing how to use it effectively are two very different things.</p>
+<p class="journal-quote">Having access to AI and knowing how to use it effectively are two very different things.</p>
 <p>It's something I'm still learning, and I suspect it's something I'll continue learning for a very long time.</p>
-<h2>Building the foundations of Sedigi/</h2>
+<h2 id="section-4">Building the foundations of Sedigi/</h2>
 <p>There's considerably more to starting a business than choosing a name and publishing a website.</p>
 <p>Every decision, from our visual identity and pricing structure to the way we communicate with potential customers, contributes to the type of business we want to become.</p>
 <p>Over the past few weeks, we've been establishing our brand, developing <a href="/#services">our services</a>, building internal systems, researching potential markets and exploring our own software solutions.</p>
@@ -254,7 +294,7 @@
 <p>There isn't an established customer base to fall back on, a recognised name to open doors or a guaranteed outcome at the end of each working day.</p>
 <p>Everything needs to be earned.</p>
 <p>But there's also something incredibly rewarding about having the freedom to explore an idea, make a decision and see where it takes you.</p>
-<h2>Finding our first customers</h2>
+<h2 id="section-5">Finding our first customers</h2>
 <p>One of the biggest challenges for any new business is establishing trust.</p>
 <p>How do you demonstrate what you're capable of when you're still building your reputation?</p>
 <p>Our approach has been to invest time in understanding potential customers before approaching them.</p>
@@ -266,7 +306,7 @@
 <p>Of course, there's no guarantee that the time invested will result in a customer. That's a reality of these early days.</p>
 <p>But every business we research, every concept we develop and every conversation we have teaches us something.</p>
 <p>Right now, that learning is incredibly valuable.</p>
-<h2>Turning curiosity into capability</h2>
+<h2 id="section-6">Turning curiosity into capability</h2>
 <p>Something I'm particularly excited about is the work we're doing behind the scenes to develop our own systems.</p>
 <p>If we're going to help businesses become more efficient, improve their digital presence and make better use of technology, we should be applying those same principles to ourselves.</p>
 <p>We're currently exploring and developing our own software solutions, experimenting with automation and looking at how artificial intelligence can support everything from market research to business intelligence.</p>
@@ -276,7 +316,7 @@
 <p>Something that fits the way we want to work, rather than having to change the way we work to fit the software.</p>
 <p>Not everything we develop will necessarily become a commercial product. Some things might simply make our own working days a little easier. Others might eventually become solutions that benefit other businesses.</p>
 <p>That's part of what makes this process so interesting.</p>
-<h2>Technology with a purpose</h2>
+<h2 id="section-7">Technology with a purpose</h2>
 <p>Despite my enthusiasm for artificial intelligence, I don't believe every problem needs an AI solution.</p>
 <p>Sometimes a well-designed spreadsheet is enough. Sometimes a small change to an existing process can make a bigger difference than introducing an entirely new system.</p>
 <p>Technology should solve a problem, improve a process or create an opportunity. If it doesn't achieve any of those things, it's worth questioning whether it's needed in the first place.</p>
@@ -286,7 +326,7 @@
 <p>Just because something can be automated doesn't necessarily mean it should be. Just because something can be generated doesn't mean it's ready to be used.</p>
 <p>Knowing the difference matters.</p>
 <p>It's a philosophy I want to remain central to Sedigi/, regardless of how the technology develops or how the business grows.</p>
-<h2>The beginning of something</h2>
+<h2 id="section-8">The beginning of something</h2>
 <p>Naturally, the ambition is to grow Sedigi/.</p>
 <p>But I don't want growth to come at the expense of the reasons the business was created.</p>
 <p>I want us to remain accessible, approachable and transparent. I want to build a business that takes an interest in the organisations it works with, understands their challenges and genuinely cares about the outcome of its work.</p>
@@ -295,10 +335,10 @@
 <p>Through this journal, I want to document some of those experiences. Not just the successes, but the decisions, challenges and lessons that come with building an independent business.</p>
 <p>Perhaps some of what we learn along the way will be useful to others who are starting or growing businesses of their own.</p>
 <p>For now, there's still an enormous amount to learn, plenty of ideas to explore and a business to build.</p>
-<p>For me, AI hasn't removed the need to work hard. If anything, it's given me more things to work hard on.</p>
+<p class="journal-quote">For me, AI hasn't removed the need to work hard. If anything, it's given me more things to work hard on.</p>
 <p>And that question I used to ask in my earliest days working in an office?</p>
 <p><em>Surely, there's a better way of doing this?</em></p>
-<p>I'm still asking it today. I've just got considerably more ways of finding the answer.</p><p><strong>David Hewitt</strong><br>Founder, Sedigi/</p><p><em>Reliable by Nature. Digital by Design.</em></p><aside class="cta" id="author"><h2>About the author</h2><p>David Hewitt is the founder of Sedigi/, with over 13 years of professional experience across marketing, digital systems, finance, compliance and business operations. His interests include artificial intelligence, business automation and helping organisations make better use of technology.</p></aside><p><a href="/insights/">← Back to Insights</a></p></div></article></main>
+<p>I'm still asking it today. I've just got considerably more ways of finding the answer.</p><p><strong>David Hewitt</strong><br>Founder, Sedigi/</p><p><em>Reliable by Nature. Digital by Design.</em></p><aside class="cta" id="author"><h2>About the author</h2><p>David Hewitt is the founder of Sedigi/, with over 13 years of professional experience across marketing, digital systems, finance, compliance and business operations. His interests include artificial intelligence, business automation and helping organisations make better use of technology.</p></aside><p><a href="/insights/">← Back to Insights</a></p></div></article></div></main>
 
 <footer>
   <div class="container footer-inner">
@@ -307,5 +347,8 @@
   </div>
 </footer>
 
+<script>
+(function(){const bar=document.querySelector('.reading-progress'),article=document.querySelector('.journal-article');if(!bar||!article)return;function update(){const rect=article.getBoundingClientRect();const distance=Math.max(1,rect.height-window.innerHeight);bar.style.transform='scaleX('+Math.min(1,Math.max(0,-rect.top/distance))+')';}window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();})();
+</script>
 </body>
 </html>
