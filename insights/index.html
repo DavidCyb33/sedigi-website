@@ -139,7 +139,13 @@
     }
   </style>
 <link rel="stylesheet" href="/assets/light-theme.css?v=1">
-</head>
+<style>
+main{overflow:hidden}
+main > .hero{isolation:isolate;position:relative;min-height:450px;display:flex;flex-direction:column;justify-content:center}
+main > .hero::before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);z-index:-1;pointer-events:none;mask-image:none;opacity:1;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.98) 22%,rgba(255,255,255,.78) 43%,transparent 74%),url('/assets/sedigi-hero.webp') right center / cover no-repeat}
+.accent-dot{color:#7955b5}
+@media(max-width:700px){main > .hero{min-height:340px}main > .hero::before{background-position:center,70% center;opacity:.5}}
+</style></head>
 
 <body>
 
@@ -163,7 +169,7 @@
   <div class="container hero">
     <div class="eyebrow">Sedigi / Insights</div>
 
-    <h1>Beyond the<br>Horizon.</h1>
+    <h1>Beyond the<br>Horizon<span class="accent-dot">.</span></h1>
 
     <p class="intro">
       Practical perspectives on digital technology,
