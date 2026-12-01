@@ -18,7 +18,9 @@
   <meta property="og:description" content="Thoughtful, consistent social media content that helps your business make an impression.">
   <meta property="og:url" content="https://sedigi.co.uk/services/social-media-design-content/">
 <link rel="stylesheet" href="/assets/light-theme.css?v=1">
-</head>
+<style>
+.social-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}.social-compare-card{min-width:0}.social-compare-card h3{margin:0 0 14px}.social-compare-card p{margin-top:16px;line-height:1.65}.social-compare-stage{--split:50%;position:relative;aspect-ratio:1;overflow:hidden;border-radius:12px;background:#eee;isolation:isolate}.social-compare-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}.social-compare-basic{clip-path:inset(0 calc(100% - var(--split)) 0 0)}.social-compare-label{position:absolute;top:12px;background:#181818;color:#fff;padding:7px 10px;border-radius:5px;font-size:12px;pointer-events:none}.social-compare-label.left{left:10px}.social-compare-label.right{right:10px}.social-compare-line{position:absolute;left:var(--split);top:0;bottom:0;width:3px;background:#7955b5;transform:translateX(-50%);pointer-events:none}.social-compare-line span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:white;color:#7955b5;border:2px solid #7955b5;font-size:25px;box-shadow:0 2px 8px #0004}.social-compare-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:3}.social-compare-stage:focus-within{outline:3px solid #7955b5;outline-offset:4px}@media(max-width:700px){.social-compare-grid{grid-template-columns:1fr}}
+</style></head>
 
 <body>
 
@@ -175,6 +177,8 @@
 
   
 
+<section id="comparison"><div class="container"><div class="eyebrow">Our work / Design comparison</div><h2>Same message. Greater impact.</h2><p class="lead">Good design is not about adding more. It's about making the right things stand out.</p><p class="muted" id="social-compare-help">Drag either handle left or right to compare a crowded AI-generated post with a more considered creative approach. You can also use the arrow keys.</p><div class="social-compare-grid"><article class="social-compare-card"><h3>Employee of the Month</h3><div class="social-compare-stage"><img src="/assets/Bella%20Pizza%20Employee%20of%20the%20Month.png" alt="Employee of the Month: refined creative concept" loading="lazy" width="1248" height="1248"><img class="social-compare-basic" src="/assets/Pizza%20Palace%20Employee%20of%20the%20Month.png" alt="Employee of the Month: crowded AI design concept" loading="lazy" width="1248" height="1248"><span class="social-compare-label left">Basic AI design</span><span class="social-compare-label right">Sedigi approach</span><div class="social-compare-line" aria-hidden="true"><span>↔</span></div><input type="range" min="0" max="100" value="50" class="social-compare-range" aria-label="Employee of the Month: percentage of basic design revealed" aria-describedby="social-compare-help"></div><p>Celebrate the person, not the decoration. A clear hierarchy and natural portrait put the employee at the centre of the message.</p></article>
+<article class="social-compare-card"><h3>Buy 1 Get 1 Free</h3><div class="social-compare-stage"><img src="/assets/The%20Corner%20Oven%20Buy%20One%20Get%20One%20Pizza%20Poster.png" alt="Buy 1 Get 1 Free: refined creative concept" loading="lazy" width="1248" height="1248"><img class="social-compare-basic" src="/assets/Mario%E2%80%99s%20Buy%20One%20Get%20One%20Pizza%20Feast.png" alt="Buy 1 Get 1 Free: crowded AI design concept" loading="lazy" width="1248" height="1248"><span class="social-compare-label left">Basic AI design</span><span class="social-compare-label right">Sedigi approach</span><div class="social-compare-line" aria-hidden="true"><span>↔</span></div><input type="range" min="0" max="100" value="50" class="social-compare-range" aria-label="Buy 1 Get 1 Free: percentage of basic design revealed" aria-describedby="social-compare-help"></div><p>A focused offer, considered typography and appetising imagery make the promotion easy to understand.</p></article></div><p class="portfolio-note">Illustrative AI-assisted design concepts using fictional business identities and employee imagery. Each pair explores the same type of brief, not an edit of an actual client post.</p></div></section>
 <!-- CREATIVE SHOWCASE -->
 
 <section>
@@ -653,5 +657,5 @@
   </div>
 </footer>
 
-</body>
+<script>document.querySelectorAll('.social-compare-range').forEach(function(input){const stage=input.closest('.social-compare-stage');function update(){stage.style.setProperty('--split',input.value+'%')}input.addEventListener('input',update);update()});</script></body>
 </html>
