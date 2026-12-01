@@ -20,6 +20,8 @@
 <link rel="stylesheet" href="/assets/light-theme.css?v=1">
 <style>
 .social-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}.social-compare-card{min-width:0}.social-compare-card h3{margin:0 0 14px}.social-compare-card p{margin-top:16px;line-height:1.65}.social-compare-stage{--split:50%;position:relative;aspect-ratio:1;overflow:hidden;border-radius:12px;background:#eee;isolation:isolate}.social-compare-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}.social-compare-basic{clip-path:inset(0 calc(100% - var(--split)) 0 0)}.social-compare-label{position:absolute;top:12px;background:#181818;color:#fff;padding:7px 10px;border-radius:5px;font-size:12px;pointer-events:none}.social-compare-label.left{left:10px}.social-compare-label.right{right:10px}.social-compare-line{position:absolute;left:var(--split);top:0;bottom:0;width:3px;background:#7955b5;transform:translateX(-50%);pointer-events:none}.social-compare-line span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:white;color:#7955b5;border:2px solid #7955b5;font-size:25px;box-shadow:0 2px 8px #0004}.social-compare-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:3}.social-compare-stage:focus-within{outline:3px solid #7955b5;outline-offset:4px}@media(max-width:700px){.social-compare-grid{grid-template-columns:1fr}}
+</style><style>
+.social-hero{position:relative;isolation:isolate;background:#fff;overflow:hidden}.social-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.97) 25%,rgba(255,255,255,.82) 45%,transparent 85%),url('/assets/sedigi-hero.webp') right center/cover no-repeat}.social-hero .hero{min-height:480px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:64px 0}.social-hero .lead,.social-hero .muted{max-width:570px}.social-hero .accent-dot{color:#7955b5}.social-secondary{margin-top:15px;font-weight:600;color:#7955b5;text-decoration:none}.social-hero .button,main .cta .button{border-radius:8px;background:#181818;color:#fff;border-color:#181818}main>section:nth-of-type(odd){background:#f6f6f6}main>section:nth-of-type(even){background:#fff}main .panel{border-radius:12px;background:#fff}main .callout{border-left-color:#7955b5}#comparison{scroll-margin-top:24px}header .nav-links{align-items:center}header .nav-links a{font-weight:600}header .nav-links .nav-quote{background:#181818;color:#fff;padding:10px 16px;border-radius:6px}header .nav-links a:hover{color:#7955b5}header .nav-links .nav-quote:hover{color:#fff;background:#333}@media(max-width:720px){.social-hero::before{opacity:.45}.social-hero .hero{min-height:0;padding:55px 0}header .nav-links{gap:12px}}
 </style></head>
 
 <body>
@@ -38,7 +40,7 @@
       <a href="/#services">Services</a>
       <a href="/#about">About</a>
       <a href="/insights/">Insights</a>
-      <a href="/quote/">Contact</a>
+      <a href="/#contact">Contact</a><a class="nav-quote" href="/quote/">Request a Quote</a>
     </div>
   </nav>
 </header>
@@ -47,14 +49,14 @@
 
   <!-- HERO -->
 
-  <div class="container hero">
+  <div class="social-hero"><div class="container hero">
     <a class="back" href="/#services">← All services</a>
 
     <div class="eyebrow" style="margin-top:25px">
       Sedigi / Social Media Design & Content
     </div>
 
-    <h1>Make every post count.</h1>
+    <h1>Make every<br>post count<span class="accent-dot">.</span></h1>
 
     <p class="lead">
       Social media content should do more than fill
@@ -63,23 +65,16 @@
       to pay attention.
     </p>
 
-    <p class="muted">
-      Sedigi creates professional social media graphics,
-      written content and campaign materials tailored
-      to your business and its audience.
-    </p>
-
-    <p class="muted">
-      Whether you need a one-off promotional graphic,
-      a coordinated campaign or a regular schedule
-      of content, we can help you create a more
-      consistent digital presence.
-    </p>
+    <p class="muted">Professional graphics, written content and campaigns designed around your business.</p>
 
     <a class="button" href="/quote/">
       Discuss Your Content ↗
     </a>
-  </div>
+    <a class="social-secondary" href="#comparison">See the difference ↓</a>
+  </div></div>
+
+<section id="comparison"><div class="container"><div class="eyebrow">Our work / Design comparison</div><h2>Same message. Greater impact.</h2><p class="lead">Good design is not about adding more. It's about making the right things stand out.</p><p class="muted" id="social-compare-help">Drag either handle left or right to compare a crowded AI-generated post with a more considered creative approach. You can also use the arrow keys.</p><div class="social-compare-grid"><article class="social-compare-card"><h3>Employee of the Month</h3><div class="social-compare-stage"><img src="/assets/Mario%E2%80%99s%20Pizza%20Employee%20of%20the%20Month%20(1).png" alt="Employee of the Month: refined creative concept" loading="lazy" width="1248" height="1248"><img class="social-compare-basic" src="/assets/Mario%E2%80%99s%20Pizza%20Employee%20of%20the%20Month.png" alt="Employee of the Month: crowded AI design concept" loading="lazy" width="1248" height="1248"><span class="social-compare-label left">Basic AI design</span><span class="social-compare-label right">Sedigi approach</span><div class="social-compare-line" aria-hidden="true"><span>↔</span></div><input type="range" min="0" max="100" value="50" class="social-compare-range" aria-label="Employee of the Month: percentage of basic design revealed" aria-describedby="social-compare-help"></div><p>Celebrate the person, not the decoration. A clear hierarchy and natural portrait put the employee at the centre of the message.</p></article>
+<article class="social-compare-card"><h3>Buy 1 Get 1 Free</h3><div class="social-compare-stage"><img src="/assets/Mario%E2%80%99s%20Pizza%20Buy%20One%20Get%20One%20Free%20(1).png" alt="Buy 1 Get 1 Free: refined creative concept" loading="lazy" width="1248" height="1248"><img class="social-compare-basic" src="/assets/Mario%E2%80%99s%20Pizza%20Buy%20One%20Get%20One%20Free.png" alt="Buy 1 Get 1 Free: crowded AI design concept" loading="lazy" width="1248" height="1248"><span class="social-compare-label left">Basic AI design</span><span class="social-compare-label right">Sedigi approach</span><div class="social-compare-line" aria-hidden="true"><span>↔</span></div><input type="range" min="0" max="100" value="50" class="social-compare-range" aria-label="Buy 1 Get 1 Free: percentage of basic design revealed" aria-describedby="social-compare-help"></div><p>A focused offer, considered typography and appetising imagery make the promotion easy to understand.</p></article></div><p class="portfolio-note">Illustrative AI-assisted design concepts for Mario’s Pizza, a fictional restaurant used to demonstrate our creative approach. These are not actual client projects.</p></div></section>
 
   <!-- WHAT WE OFFER -->
 
@@ -177,8 +172,7 @@
 
   
 
-<section id="comparison"><div class="container"><div class="eyebrow">Our work / Design comparison</div><h2>Same message. Greater impact.</h2><p class="lead">Good design is not about adding more. It's about making the right things stand out.</p><p class="muted" id="social-compare-help">Drag either handle left or right to compare a crowded AI-generated post with a more considered creative approach. You can also use the arrow keys.</p><div class="social-compare-grid"><article class="social-compare-card"><h3>Employee of the Month</h3><div class="social-compare-stage"><img src="/assets/Bella%20Pizza%20Employee%20of%20the%20Month.png" alt="Employee of the Month: refined creative concept" loading="lazy" width="1248" height="1248"><img class="social-compare-basic" src="/assets/Pizza%20Palace%20Employee%20of%20the%20Month.png" alt="Employee of the Month: crowded AI design concept" loading="lazy" width="1248" height="1248"><span class="social-compare-label left">Basic AI design</span><span class="social-compare-label right">Sedigi approach</span><div class="social-compare-line" aria-hidden="true"><span>↔</span></div><input type="range" min="0" max="100" value="50" class="social-compare-range" aria-label="Employee of the Month: percentage of basic design revealed" aria-describedby="social-compare-help"></div><p>Celebrate the person, not the decoration. A clear hierarchy and natural portrait put the employee at the centre of the message.</p></article>
-<article class="social-compare-card"><h3>Buy 1 Get 1 Free</h3><div class="social-compare-stage"><img src="/assets/The%20Corner%20Oven%20Buy%20One%20Get%20One%20Pizza%20Poster.png" alt="Buy 1 Get 1 Free: refined creative concept" loading="lazy" width="1248" height="1248"><img class="social-compare-basic" src="/assets/Mario%E2%80%99s%20Buy%20One%20Get%20One%20Pizza%20Feast.png" alt="Buy 1 Get 1 Free: crowded AI design concept" loading="lazy" width="1248" height="1248"><span class="social-compare-label left">Basic AI design</span><span class="social-compare-label right">Sedigi approach</span><div class="social-compare-line" aria-hidden="true"><span>↔</span></div><input type="range" min="0" max="100" value="50" class="social-compare-range" aria-label="Buy 1 Get 1 Free: percentage of basic design revealed" aria-describedby="social-compare-help"></div><p>A focused offer, considered typography and appetising imagery make the promotion easy to understand.</p></article></div><p class="portfolio-note">Illustrative AI-assisted design concepts using fictional business identities and employee imagery. Each pair explores the same type of brief, not an edit of an actual client post.</p></div></section>
+
 <!-- CREATIVE SHOWCASE -->
 
 <section>
