@@ -1006,7 +1006,9 @@
 .journal-art{background:#181818;color:#fff;border-radius:12px;padding:32px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}
 .journal-art strong{font-size:clamp(25px,3vw,40px);line-height:1.1}
 @media(max-width:700px){#home > .hero{min-height:480px}#home > .hero::before{opacity:.5}.journey-row{padding:20px;gap:20px}.journey-row:nth-child(even)>div:first-child,.journey-row:nth-child(even)>.journey-links{order:initial}.journal-feature .container{grid-template-columns:1fr}}
-</style><style>#home > .hero::before{background-image:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.98) 22%,rgba(255,255,255,.7) 43%,transparent 70%),url('/assets/sedigi-hero.webp'),url('/assets/hero-space-dust.svg?v=3');background-size:cover;background-position:center,right center,center; background-repeat:no-repeat}@media(max-width:700px){#home > .hero::before{background-position:center,70% center,center;opacity:.55}}</style><style>.journey-visual{height:auto;aspect-ratio:16/9;object-fit:contain;background:#eee}</style></head>
+</style><style>#home > .hero::before{background-image:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.98) 22%,rgba(255,255,255,.7) 43%,transparent 70%),url('/assets/sedigi-hero.webp'),url('/assets/hero-space-dust.svg?v=3');background-size:cover;background-position:center,right center,center; background-repeat:no-repeat}@media(max-width:700px){#home > .hero::before{background-position:center,70% center,center;opacity:.55}}</style><style>.journey-visual{height:auto;aspect-ratio:16/9;object-fit:contain;background:#eee}</style><link rel="stylesheet" href="/assets/page-nav.css?v=1">
+<script defer src="/assets/page-nav.js?v=1"></script>
+</head>
 
 <body>
 
@@ -1083,7 +1085,8 @@
 
   <!-- EXPANDABLE SERVICES -->
 
-  <section id="services" class="services-section">
+  <nav class="sedigi-page-nav" aria-label="On this page"><div class="sedigi-page-nav-inner"><span class="sedigi-page-nav-label">On this page</span><button class="sedigi-page-nav-toggle" type="button" aria-expanded="false" aria-controls="sedigi-page-links">On this page</button><div class="sedigi-page-nav-links" id="sedigi-page-links"><a href="#services">Services</a><a href="#page-health-check">Health Check</a><a href="#about">About</a><a href="#page-journal">Journal</a><a href="#contact">Contact</a></div></div></nav>
+<section id="services" class="services-section" data-sedigi-anchor>
     <div class="container">
 
       <div class="eyebrow">01 / What we do</div>
@@ -1104,7 +1107,7 @@
   <!-- FEATURED DIGITAL HEALTH CHECK -->
 
   <section class="health-feature"
-           aria-labelledby="health-feature-title">
+           aria-labelledby="health-feature-title" id="page-health-check" data-sedigi-anchor>
     <div class="container">
 
       <div class="health-panel">
@@ -1154,7 +1157,7 @@
 
   <!-- ABOUT -->
 
-  <section id="about" class="about-section">
+  <section id="about" class="about-section" data-sedigi-anchor>
     <div class="container">
 
       <div class="eyebrow">
@@ -1242,9 +1245,9 @@
     </div>
   </section>
 
-  <section class="journal-feature" aria-labelledby="journal-title"><div class="container"><div><div class="eyebrow">Beyond the Horizon / Edition 001</div><h2 id="journal-title">The Founder's Journal<span class="accent-dot">.</span></h2><p>A personal look at building Sedigi, exploring technology and finding better ways to work.</p><a class="button" href="/insights/surely-theres-a-better-way/">Read the journal ↗</a></div><div class="journal-art"><small>THE FOUNDER'S JOURNAL / 001</small><strong>Surely, there's a better way of doing this<span class="accent-dot">?</span></strong><small>8 MIN READ</small></div></div></section><!-- CONTACT -->
+  <section class="journal-feature" aria-labelledby="journal-title" id="page-journal" data-sedigi-anchor><div class="container"><div><div class="eyebrow">Beyond the Horizon / Edition 001</div><h2 id="journal-title">The Founder's Journal<span class="accent-dot">.</span></h2><p>A personal look at building Sedigi, exploring technology and finding better ways to work.</p><a class="button" href="/insights/surely-theres-a-better-way/">Read the journal ↗</a></div><div class="journal-art"><small>THE FOUNDER'S JOURNAL / 001</small><strong>Surely, there's a better way of doing this<span class="accent-dot">?</span></strong><small>8 MIN READ</small></div></div></section><!-- CONTACT -->
 
-  <section id="contact" class="contact">
+  <section id="contact" class="contact" data-sedigi-anchor>
     <div class="container">
 
       <div class="eyebrow">
